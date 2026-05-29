@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Coppers | Urban Performance Sneakers</title>
+    <meta
+      name="description"
+      content="Shop Coppers, a new urban sneaker brand built for movement, street style, and copper-sharp detail."
+    />
+    <link rel="icon" href="assets/coppers-logo.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary">
+      <a class="brand" href="#top" aria-label="Coppers home">
+        <img src="assets/coppers-logo.svg" alt="Coppers" />
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#drop">Drop</a>
+        <a href="#details">Details</a>
+        <a href="#fit">Fit</a>
+      </nav>
+      <a class="bag-link" href="#purchase" aria-label="Go to shopping bag">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.2 8.5h11.6l-.9 11.2H7.1L6.2 8.5Zm3-2.2a2.8 2.8 0 0 1 5.6 0v2.2H9.2V6.3Z" />
+        </svg>
+        <span id="bagCount">0</span>
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="drop">
+        <div class="hero-copy">
+          <p class="eyebrow">First Coppers drop</p>
+          <h1>Coppers Forge 01</h1>
+          <p class="lead">
+            Meet the Coppers Forge 01: a sharp low-top sneaker made for city
+            movement, late-night courts, and clean everyday fits.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#purchase">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h12.2l-4.6-4.6L14 6l7 7-7 7-1.4-1.4 4.6-4.6H5v-2Z" />
+              </svg>
+              Shop Forge 01
+            </a>
+            <a class="button ghost" href="#details">Explore tech</a>
+          </div>
+        </div>
+        <div class="hero-product" aria-label="Coppers Forge 01 sneaker">
+          <p class="drop-code">FORGE 01</p>
+          <img
+            id="heroShoe"
+            src="assets/coppers-sneaker.png"
+            alt="Coppers Forge 01 sneaker in Black / Copper"
+          />
+          <div class="ticker" aria-hidden="true">
+            <span>ORIGINAL DROP</span>
+            <span>URBAN GRIP</span>
+            <span>COPPER STRIKE</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="product-band" id="purchase" aria-labelledby="productTitle">
+        <div class="product-visual">
+          <img id="productShoe" src="assets/coppers-sneaker.png" alt="Side view of Coppers Forge 01 in Black / Copper" />
+        </div>
+        <article class="buy-panel">
+          <p class="eyebrow">Coppers original</p>
+          <h2 id="productTitle">Forge 01</h2>
+          <p class="price">$149</p>
+          <p class="product-text">
+            Matte black mesh, reinforced charcoal overlays, brushed copper
+            hits, and a springy street sole built for quick cuts and long days.
+          </p>
+
+          <div class="option-group" aria-labelledby="colorLabel">
+            <div class="option-head">
+              <h3 id="colorLabel">Color</h3>
+              <span id="selectedColor">Black / Copper</span>
+            </div>
+            <div class="swatches" role="radiogroup" aria-label="Choose color">
+              <button
+                class="swatch is-active"
+                type="button"
+                data-color="Black / Copper"
+                data-image="assets/coppers-sneaker.png"
+                aria-label="Black and copper"
+              ></button>
+              <button
+                class="swatch silver"
+                type="button"
+                data-color="Graphite / Steel"
+                data-image="assets/coppers-sneaker-steel.png"
+                aria-label="Graphite and steel"
+              ></button>
+              <button
+                class="swatch volt"
+                type="button"
+                data-color="Coal / Volt"
+                data-image="assets/coppers-sneaker-volt.png"
+                aria-label="Coal and volt"
+              ></button>
+            </div>
+          </div>
+
+          <div class="option-group" aria-labelledby="sizeLabel">
+            <div class="option-head">
+              <h3 id="sizeLabel">Size</h3>
+              <span id="selectedSize">Select</span>
+            </div>
+            <div class="sizes" role="radiogroup" aria-label="Choose shoe size">
+              <button type="button" data-size="7">7</button>
+              <button type="button" data-size="8">8</button>
+              <button type="button" data-size="9">9</button>
+              <button type="button" data-size="10">10</button>
+              <button type="button" data-size="11">11</button>
+              <button type="button" data-size="12">12</button>
+            </div>
+          </div>
+
+          <div class="quantity-row">
+            <span>Quantity</span>
+            <div class="stepper" aria-label="Choose quantity">
+              <button type="button" id="minusQty" aria-label="Decrease quantity">-</button>
+              <output id="qtyValue" aria-live="polite">1</output>
+              <button type="button" id="plusQty" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
+
+          <button class="checkout" type="button" id="addToBag">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M6.2 8.5h11.6l-.9 11.2H7.1L6.2 8.5Zm3-2.2a2.8 2.8 0 0 1 5.6 0v2.2H9.2V6.3Z" />
+            </svg>
+            Add to bag
+          </button>
+          <p class="status" id="bagStatus" aria-live="polite">Free city shipping on the first drop.</p>
+        </article>
+      </section>
+
+      <section class="detail-grid" id="details" aria-labelledby="detailsTitle">
+        <div>
+          <p class="eyebrow">Built for the block</p>
+          <h2 id="detailsTitle">Original from the ground up.</h2>
+        </div>
+        <article>
+          <span>01</span>
+          <h3>CopperFlex plate</h3>
+          <p>Responsive underfoot snap for starts, stops, stairs, and subway sprints.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Night-grip outsole</h3>
+          <p>Wide traction geometry keeps the shoe stable on asphalt, concrete, and court paint.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Armored comfort</h3>
+          <p>Breathable mesh sits under structured overlays, giving the sneaker shape without stiffness.</p>
+        </article>
+      </section>
+
+      <section class="fit-section" id="fit" aria-labelledby="fitTitle">
+        <div class="fit-copy">
+          <p class="eyebrow">Fit check</p>
+          <h2 id="fitTitle">True to size. Loud in silence.</h2>
+          <p>
+            Forge 01 is tuned for a snug athletic feel with enough toe room for
+            all-day wear. The copper details catch light without shouting.
+          </p>
+        </div>
+        <div class="stats" aria-label="Product stats">
+          <div>
+            <strong>312g</strong>
+            <span>Lightweight build</span>
+          </div>
+          <div>
+            <strong>8mm</strong>
+            <span>Responsive drop</span>
+          </div>
+          <div>
+            <strong>24h</strong>
+            <span>Launch shipping</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <img src="assets/coppers-logo.svg" alt="Coppers" />
+      <p>Forge your lane.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
